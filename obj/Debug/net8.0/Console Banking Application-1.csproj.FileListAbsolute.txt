@@ -1,0 +1,14 @@
+Z:\c#\Console Banking Application-1\bin\Debug\net8.0\Console Banking Application-1.exe
+Z:\c#\Console Banking Application-1\bin\Debug\net8.0\Console Banking Application-1.deps.json
+Z:\c#\Console Banking Application-1\bin\Debug\net8.0\Console Banking Application-1.runtimeconfig.json
+Z:\c#\Console Banking Application-1\bin\Debug\net8.0\Console Banking Application-1.dll
+Z:\c#\Console Banking Application-1\bin\Debug\net8.0\Console Banking Application-1.pdb
+Z:\c#\Console Banking Application-1\obj\Debug\net8.0\Console Banking Application-1.GeneratedMSBuildEditorConfig.editorconfig
+Z:\c#\Console Banking Application-1\obj\Debug\net8.0\Console Banking Application-1.AssemblyInfoInputs.cache
+Z:\c#\Console Banking Application-1\obj\Debug\net8.0\Console Banking Application-1.AssemblyInfo.cs
+Z:\c#\Console Banking Application-1\obj\Debug\net8.0\Console Banking Application-1.csproj.CoreCompileInputs.cache
+Z:\c#\Console Banking Application-1\obj\Debug\net8.0\Console Banking Application-1.dll
+Z:\c#\Console Banking Application-1\obj\Debug\net8.0\refint\Console Banking Application-1.dll
+Z:\c#\Console Banking Application-1\obj\Debug\net8.0\Console Banking Application-1.pdb
+Z:\c#\Console Banking Application-1\obj\Debug\net8.0\Console Banking Application-1.genruntimeconfig.cache
+Z:\c#\Console Banking Application-1\obj\Debug\net8.0\ref\Console Banking Application-1.dll
